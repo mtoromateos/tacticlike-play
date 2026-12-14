@@ -14,9 +14,9 @@
   <meta name="apple-mobile-web-app-title" content="TacticLike">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-D7pQRU2Z.js"></script>
+  <script type="module" crossorigin src="./assets/index-CIYOQ4kH.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/vendor-CbJILHrL.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-BXzL3PAD.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-5QOaYyT9.css">
 </head>
 <body>
   <div id="app">
@@ -103,14 +103,15 @@
     <div id="meta" class="screen hidden">
       <div class="panel">
         <h1>Mejoras</h1>
-        <p class="sub">Cada personaje tiene dos monedas. La chatarra compra equipo (subidas numéricas) y se conserva aunque muera. La experiencia compra habilidades y solo se cobra al abandonar en un checkpoint; si muere, la pierde junto con las habilidades.</p>
+        <p class="sub">Cada personaje tiene dos monedas. La <b>chatarra</b> compra equipamiento (cambia su aspecto) y se conserva aunque muera. La <b>experiencia</b> compra mejoras de clase y solo se cobra al abandonar en un checkpoint; si muere, la pierde junto con ellas.</p>
         <div class="tabs" id="metaTabs"></div>
-        <h2 class="sec" id="metaWho"></h2>
-        <div class="scrap"><b id="scrapN">0</b> chatarra · <b id="xpN">0</b> XP</div>
-        <div id="metaRows"></div>
-        <h2 class="sec">Habilidades (experiencia)</h2>
-        <p class="sub small">Estilos de juego por clase. En cada pareja eliges una y descartas la otra; puedes cambiar entre las dos cuando quieras.</p>
-        <div id="perkRows"></div>
+        <div class="mwho"><img id="metaPreview" alt=""><div><h2 class="sec" id="metaWho"></h2><div class="scrap"><b id="scrapN">0</b> chatarra · <b id="xpN">0</b> XP</div></div></div>
+        <div class="tabs kinds" id="metaKinds"><button data-k="gear">Equipamiento · chatarra</button><button data-k="class">Clase · XP</button></div>
+        <div id="metaGear"><div id="metaRows"></div></div>
+        <div id="metaClass" class="hidden">
+          <p class="sub small">Estilos de juego de la clase. En cada pareja eliges una y descartas la otra; puedes cambiar entre las dos cuando quieras.</p>
+          <div id="perkRows"></div>
+        </div>
         <p class="err" id="metaMsg"></p>
         <div class="cta">
           <button class="btn ghost" id="bExport" title="Descarga tu progresión y partida como archivo">Exportar</button>
