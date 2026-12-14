@@ -14,9 +14,9 @@
   <meta name="apple-mobile-web-app-title" content="TacticLike">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-CQLr6G31.js"></script>
+  <script type="module" crossorigin src="./assets/index-B_PwKGmp.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/vendor-DnCjRKB4.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-B141T4Ip.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-z4Yv0Nca.css">
 </head>
 <body>
   <div id="app">
@@ -28,7 +28,7 @@
         <div class="pill"><div class="up"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1.5L10.5 7H7.5v3.5h-3V7H1.5z" fill="#1d2731"/></svg></div><b id="meters">0 m</b><small id="best"></small></div>
         <div class="pill biome"><b id="biome"></b><small id="cpdist"></small></div>
         <div class="pill"><b id="turn">Turno 1</b></div>
-        <button class="pill ib" id="bSound" title="Sonido">♪</button>
+        <button class="pill ib" id="bSettingsHud" title="Ajustes">⚙</button>
         <button class="pill ib fsbtn" title="Pantalla completa">⛶</button>
         <button class="pill ib" id="bHelp" title="Cómo se juega">?</button>
       </div>
@@ -83,11 +83,21 @@
         <div class="cta">
           <button class="btn ghost" id="bHelpStart">Cómo jugar</button>
           <button class="btn ghost" id="bMeta">Mejoras</button>
+          <button class="btn ghost" id="bSettings">Ajustes</button>
           <button class="btn ghost" id="bOnline">Online</button>
           <button class="btn ghost hidden" id="bInstall" title="Instalar en el dispositivo para jugar sin conexión">Instalar app</button>
           <button class="btn ghost hidden" id="bContinue">Continuar</button>
           <button class="btn go" id="bStart">Empezar</button>
         </div>
+      </div>
+    </div>
+
+    <div id="settings" class="screen hidden">
+      <div class="panel small">
+        <h1>Ajustes</h1>
+        <div class="setrow"><h3>Sonido</h3><div class="seg" id="segSound"></div></div>
+        <div class="setrow"><h3>Movimiento</h3><p>Reducido quita saltos, sacudidas, partículas y fundidos. Automático sigue el ajuste del sistema.</p><div class="seg" id="segMotion"></div></div>
+        <div class="cta"><button class="btn go" id="bSettingsClose">Volver</button></div>
       </div>
     </div>
 
