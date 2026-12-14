@@ -14,9 +14,9 @@
   <meta name="apple-mobile-web-app-title" content="TacticLike">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-PgPaAK4X.js"></script>
+  <script type="module" crossorigin src="./assets/index-Bscn7gWo.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/vendor-CbJILHrL.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-Def3fz-L.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-WQgJmbxt.css">
 </head>
 <body>
   <div id="app">
@@ -36,27 +36,24 @@
     </div>
 
     <div id="sheet" class="hidden">
+      <div class="tip hidden" id="hint"></div>
       <div class="unit">
         <div class="portrait" id="portrait"></div>
         <div class="info">
-          <div class="name" id="uname"></div>
-          <div class="cls" id="ucls"></div>
-          <div class="hpbar" id="uhp"></div>
-          <div class="perks" id="uperks"></div>
-          <div class="cov" id="ucov"></div>
+          <div class="top"><span class="name" id="uname"></span><div class="hpbar" id="uhp"></div></div>
+          <div class="sub"><span id="ucls"></span><span class="cov" id="ucov"></span><span class="perks" id="uperks"></span></div>
         </div>
-        <div class="ap"><span>Acciones</span><div id="uap"></div></div>
+        <div class="ap"><span id="utime">Tiempo 1/2</span><div id="uap"></div></div>
       </div>
       <div class="crew hidden" id="crew"></div>
-      <p class="hint" id="hint"></p>
-      <div class="cta">
-        <button class="btn ghost" id="bWatch" title="Vigilar (V)">Vigilar</button>
-        <button class="btn ghost" id="bReload" title="Recargar (R)">Recargar</button>
+      <div class="cta" id="cta">
+        <button class="btn ghost" id="bWatch" title="Vigilar (V)"><span class="ic">👁</span><span class="lb">Vigilar</span></button>
+        <button class="btn ghost" id="bReload" title="Recargar (R)"><span class="ic">⟳</span><span class="lb">Recargar</span></button>
         <div id="abil" class="abil"></div>
-        <button class="btn ghost hidden" id="bRevive" title="Reanimar al aliado caído de al lado">Reanimar</button>
-        <button class="btn ghost hidden" id="bHack" title="Piratear la terminal de al lado">Piratear</button>
-        <button class="btn ghost" id="bUndo" title="Deshacer (Z)">Deshacer</button>
-        <button class="btn ghost hidden" id="bForce" title="Resolver ya sin esperar a los que faltan">Forzar</button>
+        <button class="btn ghost ab hidden" id="bRevive" title="Reanimar al aliado caído de al lado"><span class="ic">✚</span><span class="lb">Reanimar</span></button>
+        <button class="btn ghost ab hidden" id="bHack" title="Piratear la terminal de al lado"><span class="ic">⌨</span><span class="lb">Piratear</span></button>
+        <button class="btn ghost" id="bUndo" title="Deshacer (Z)"><span class="ic">↶</span><span class="lb" id="undoLb">Deshacer</span></button>
+        <button class="btn ghost hidden" id="bForce" title="Resolver ya sin esperar a los que faltan"><span class="ic">⏩</span><span class="lb">Forzar</span></button>
         <button class="btn go" id="bReady" title="Ejecutar el tiempo (Espacio)">Esperar</button>
       </div>
     </div>
