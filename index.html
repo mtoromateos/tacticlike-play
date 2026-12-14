@@ -7,7 +7,7 @@
   <title>TacticLike</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-DwuAAxTa.js"></script>
+  <script type="module" crossorigin src="./assets/index-Bl_sMhvH.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/vendor-D9K_pOnc.js">
   <link rel="stylesheet" crossorigin href="./assets/index-CP35gVF0.css">
 </head>
@@ -59,8 +59,9 @@
       <div class="panel">
         <h1>TacticLike</h1>
         <p class="sub">Avanza todo lo que puedas por un bosque infestado de robots.</p>
-        <div class="count"><span>Jugadores</span><div id="nplayers" style="display:flex;gap:6px"></div></div>
-        <div class="tabs hidden" id="ptabs"></div>
+        <p class="sub small" id="pteam"></p>
+        <div class="tabs" id="ptabs"></div>
+        <button class="btn ghost" id="bTeam" style="margin-bottom:10px"></button>
         <div class="field"><label>Nombre</label><input id="pname" maxlength="12" value="Kai"></div>
         <p class="sub small" id="pinfo"></p>
         <label class="lbl">Clase</label>
@@ -93,7 +94,7 @@
     <div id="meta" class="screen hidden">
       <div class="panel">
         <h1>Mejoras</h1>
-        <p class="sub">Gana chatarra avanzando y eliminando robots, y gástala en mejoras permanentes de cada personaje. Solo la cobras si abandonas en un checkpoint; si el personaje muere, lo pierde todo.</p>
+        <p class="sub">Gana chatarra avanzando y eliminando robots, y gástala en mejoras permanentes de cada personaje. Solo la cobras si abandonas en un checkpoint; si el personaje muere, lo pierde todo salvo el 20 % de la chatarra.</p>
         <div class="tabs" id="metaTabs"></div>
         <h2 class="sec" id="metaWho"></h2>
         <div class="scrap"><b id="scrapN">0</b> chatarra</div>
