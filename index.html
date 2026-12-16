@@ -14,9 +14,9 @@
   <meta name="apple-mobile-web-app-title" content="TacticLike">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-ydtOF9Am.js"></script>
+  <script type="module" crossorigin src="./assets/index-Bi6W1jus.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/vendor-BQfUqJ7U.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-C0FHvR0B.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-UMfZeoTn.css">
 </head>
 <body>
   <div id="app">
@@ -92,6 +92,14 @@
       </div>
     </div>
 
+    <div id="unitCard" class="screen hidden">
+      <div class="panel small">
+        <div class="uc-head"><div class="uc-img" id="ucImg"></div><div><h1 id="ucName"></h1><p class="sub" id="ucRole"></p></div></div>
+        <div id="ucBody"></div>
+        <div class="cta"><button class="btn go" id="bUcClose">Cerrar</button></div>
+      </div>
+    </div>
+
     <div id="settings" class="screen hidden">
       <div class="panel small">
         <h1>Ajustes</h1>
@@ -116,8 +124,9 @@
         <p class="sub">Cada personaje tiene dos monedas. La <b>chatarra</b> compra equipamiento y se conserva aunque muera. La <b>experiencia</b> compra mejoras de clase y solo se cobra al abandonar en un checkpoint; si muere, la pierde junto con ellas.</p>
         <div class="tabs" id="metaTabs"></div>
         <div class="mwho"><img id="metaPreview" alt=""><div><h2 class="sec" id="metaWho"></h2><div class="scrap"><b id="scrapN">0</b> chatarra · <b id="xpN">0</b> XP</div></div></div>
-        <div class="tabs kinds" id="metaKinds"><button data-k="gear">Equipamiento</button><button data-k="class">Clase</button></div>
+        <div class="tabs kinds" id="metaKinds"><button data-k="gear">Equipamiento</button><button data-k="class">Clase</button><button data-k="fallen">Caídos</button></div>
         <div id="metaGear"><div id="metaRows"></div></div>
+        <div id="metaFallen" class="hidden"></div>
         <div id="metaClass" class="hidden">
           <p class="sub small">Estilos de juego de la clase. En cada pareja eliges una y descartas la otra; puedes cambiar entre las dos cuando quieras.</p>
           <div id="perkRows"></div>
