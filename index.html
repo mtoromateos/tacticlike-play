@@ -14,9 +14,9 @@
   <meta name="apple-mobile-web-app-title" content="TacticLike">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-CFhaN_4k.js"></script>
+  <script type="module" crossorigin src="./assets/index-Sxqs_d8f.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/vendor-BQfUqJ7U.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-8cBhk1yZ.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-FKjwVUol.css">
 </head>
 <body>
   <div id="app">
@@ -159,6 +159,9 @@
       <div class="panel small">
         <h1>Jugar online</h1>
         <p class="sub">Usa el personaje que has elegido. Crea una sala y pasa el código a tus amigos (hasta 4).</p>
+        <label class="opt"><input type="checkbox" id="optVeterans" checked> Permitir veteranos <small>(personajes con progresión permanente; si no, todos juegan con el Invitado)</small></label>
+        <button class="btn ghost hidden" id="bResumeHost"></button>
+        <button class="linkbtn hidden" id="bDropHost">Descartar la sesión guardada</button>
         <input id="roomCode" class="code" maxlength="4" placeholder="CÓDIGO" autocomplete="off" autocapitalize="characters">
         <p class="err" id="onErr"></p>
         <div class="cta">
@@ -177,6 +180,7 @@
         <p class="err" id="lobbyErr"></p>
         <div class="cta">
           <button class="btn ghost" id="bLeave">Salir</button>
+          <button class="btn ghost" id="bLobbyMeta">Mejoras</button>
           <button class="btn go" id="bLobbyStart">Empezar</button>
         </div>
       </div>
